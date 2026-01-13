@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ABOKICHI</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span>USD <span class="dropdown-arrow">▼</span></span>
+                <span class="location-icon">📍</span>
+                <span>Stores</span>
+            </div>
+            <div class="top-bar-right">
+                <span>Login/ Register</span>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <span class="logo-icon">⚙</span>
+                <h1 class="logo">ABOKICHI</h1>
+            </div>
+            <nav>
+                <a href="products.html">Shop <span class="dropdown-arrow">▼</span></a>
+                <a href="#">Our story</a>
+                <a href="#">Recipes</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="header-icons">
+                <span class="icon">🔍</span>
+                <span class="icon">❤</span>
+                <span class="icon cart-icon">🛍 <span id="cart-count">0</span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="products-banner">
+        <div class="container">
+            <h2 class="banner-title">PRODUCTS</h2>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="products-controls">
+            <div class="products-count">
+                <span>| Products (<span id="product-count">18</span>)</span>
+            </div>
+            <div class="controls-right">
+                <button class="filter-btn" id="filter-toggle">☰ Filter</button>
+                <span class="separator">|</span>
+                <div class="view-toggle">
+                    <span class="view-icon active" data-view="grid">⊞</span>
+                    <span class="view-icon" data-view="list">☰</span>
+                </div>
+                <div class="sort-control">
+                    <label for="sort-select">Sort By:</label>
+                    <select id="sort-select">
+                        <option value="name-asc">Alphabetically, A-Z</option>
+                        <option value="name-desc">Alphabetically, Z-A</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="rating-asc">Rating: Low to High</option>
+                        <option value="rating-desc">Rating: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="products-layout">
+            <aside class="filters-sidebar" id="filters-sidebar">
+                <div class="filter-section">
+                    <h4>Categories</h4>
+                    <label><input type="checkbox" name="category" value="chili-oil"> Chili oil; Okazu</label>
+                    <label><input type="checkbox" name="category" value="miso-soup"> Miso Soup</label>
+                    <label><input type="checkbox" name="category" value="matcha"> Instant Matcha</label>
+                    <label><input type="checkbox" name="category" value="coffee"> Coffee</label>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Type</h4>
+                    <label><input type="checkbox" name="pack" value="single"> Single Pack</label>
+                    <label><input type="checkbox" name="pack" value="multi"> Multi Set</label>
+                </div>
+
+                <div class="filter-section">
+                    <h4>Flavours</h4>
+                    <label><input type="checkbox" name="flavour" value="original"> Original</label>
+                    <label><input type="checkbox" name="flavour" value="spicy"> Spicy</label>
+                    <label><input type="checkbox" name="flavour" value="mild"> Mild</label>
+                </div>
+            </aside>
+
+            <div class="products-content">
+
+                <div id="products-grid" class="products-grid">
+                    <!-- Products will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ABOKICHI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/products.js"></script>
+</body>
+</html>
